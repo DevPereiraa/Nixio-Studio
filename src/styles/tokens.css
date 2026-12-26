@@ -1,0 +1,105 @@
+/* Nixio design tokens. Everything is greyscale: hierarchy comes from luminance, size and texture. */
+:root {
+  --font: 'Geist Variable', 'Geist', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --radius-xl: 28px;
+  --radius-lg: 20px;
+  --radius-md: 14px;
+  --radius-sm: 10px;
+  --radius-full: 999px;
+
+  --gap: 16px;
+  --card-pad: 24px;
+  --row-pad: 14px;
+  --control: 42px;
+  --sidebar: 76px;
+
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+:root[data-density='compact'] {
+  --gap: 12px;
+  --card-pad: 18px;
+  --row-pad: 9px;
+  --control: 38px;
+}
+
+:root,
+:root[data-theme='light'] {
+  color-scheme: light;
+  --bg: #f3f4f3;
+  --surface: #ffffff;
+  --surface-2: #eaebe9;
+  --surface-3: #f6f7f6;
+  --surface-hover: #f1f2f1;
+  --field: #f3f4f3;
+  --border: #e5e7e5;
+  --border-strong: #cfd2cf;
+  --text: #171819;
+  --text-2: #646866;
+  --text-3: #858987;
+
+  --sidebar-bg: #171819;
+  --sidebar-icon: #8d918f;
+  --sidebar-hover: #26282a;
+  --sidebar-active-bg: #ffffff;
+  --sidebar-active: #171819;
+  --sidebar-line: #2c2e30;
+
+  /* The single inverted surface used for emphasis. */
+  --ink: #171819;
+  --ink-hover: #2c2e30;
+  --on-ink: #ffffff;
+  --on-ink-2: #a4a8a6;
+  --ink-line: #34373a;
+
+  --c1: #171819;
+  --c2: #6d716f;
+  --c3: #a9adab;
+  --c4: #d3d6d4;
+  --track: #e2e4e2;
+  --hatch: #9b9f9d;
+  --grid: #ebedeb;
+
+  --overlay: rgb(23 24 25 / 0.38);
+  --shadow-pop: 0 1px 2px rgb(23 24 25 / 0.06), 0 16px 40px -8px rgb(23 24 25 / 0.18);
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #0f1010;
+  --surface: #191a1b;
+  --surface-2: #242627;
+  --surface-3: #1f2122;
+  --surface-hover: #212324;
+  --field: #232526;
+  --border: #292b2c;
+  --border-strong: #434647;
+  --text: #edeeed;
+  --text-2: #a6aaa8;
+  --text-3: #868a88;
+
+  /* The rail lifts above the page instead of sinking into it. */
+  --sidebar-bg: #191a1b;
+  --sidebar-icon: #8a8e8c;
+  --sidebar-hover: #262829;
+  --sidebar-active-bg: #e4e6e4;
+  --sidebar-active: #131414;
+  --sidebar-line: #2b2d2e;
+
+  --ink: #dfe1df;
+  --ink-hover: #f4f5f4;
+  --on-ink: #131414;
+  --on-ink-2: #5c605e;
+  --ink-line: #c3c6c4;
+
+  --c1: #e6e8e6;
+  --c2: #9da19f;
+  --c3: #656968;
+  --c4: #3e4142;
+  --track: #2c2f30;
+  --hatch: #6b6f6d;
+  --grid: #262829;
+
+  --overlay: rgb(0 0 0 / 0.62);
+  --shadow-pop: 0 0 0 1px #2f3233, 0 20px 48px -8px rgb(0 0 0 / 0.7);
+}
