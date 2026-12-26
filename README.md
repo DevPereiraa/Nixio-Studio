@@ -31,20 +31,22 @@ O app abre em `http://localhost:5173`.
 
 ## Telas
 
-| Tela | Rota |
-| --- | --- |
-| [Visão geral](#visão-geral) | `/` |
-| [Meu expediente](#meu-expediente) | `/my-time` |
-| [Equipe](#equipe) | `/team` |
-| [Detalhes do colaborador](#detalhes-do-colaborador) | `/team/:id` |
-| [Escalas](#escalas) | `/schedule` |
-| [Controle de ponto](#controle-de-ponto) | `/time-tracking` |
-| [Folhas de ponto](#folhas-de-ponto) | `/timesheets` |
-| [Projetos](#projetos) | `/projects` |
-| [Detalhes do projeto](#detalhes-do-projeto) | `/projects/:id` |
-| [Relatórios](#relatórios) | `/reports` |
-| [Organização](#organização) | `/organization` |
-| [Configurações](#configurações) | `/settings` |
+Os prints mostram a plataforma em inglês, o idioma padrão.
+
+| Tela | Em inglês | Rota |
+| --- | --- | --- |
+| [Visão geral](#visão-geral) | Overview | `/` |
+| [Meu expediente](#meu-expediente) | My Time | `/my-time` |
+| [Equipe](#equipe) | Team | `/team` |
+| [Detalhes do colaborador](#detalhes-do-colaborador) | Employee details | `/team/:id` |
+| [Escalas](#escalas) | Schedule | `/schedule` |
+| [Controle de ponto](#controle-de-ponto) | Time Tracking | `/time-tracking` |
+| [Folhas de ponto](#folhas-de-ponto) | Timesheets | `/timesheets` |
+| [Projetos](#projetos) | Projects | `/projects` |
+| [Detalhes do projeto](#detalhes-do-projeto) | Project details | `/projects/:id` |
+| [Relatórios](#relatórios) | Reports | `/reports` |
+| [Organização](#organização) | Organization | `/organization` |
+| [Configurações](#configurações) | Settings | `/settings` |
 
 ### Visão geral
 
