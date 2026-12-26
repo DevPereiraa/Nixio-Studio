@@ -5,8 +5,8 @@ Plataforma web de gestão de equipes: ponto, escalas, folhas de ponto, projetos 
 O projeto é só frontend. Não há servidor, API nem login: os dados simulam uma empresa fictícia, a Nixio Studio, e tudo o que você altera fica salvo no navegador.
 
 <p align="center">
-  <img src="docs/screenshots/overview-dark-web.png" width="75%" alt="Visão geral no tema escuro, no desktop">
-  <img src="docs/screenshots/overview-dark-mobile.png" width="21.5%" alt="Visão geral no tema escuro, no celular">
+  <img src="docs/screenshots/en/overview-dark-web.png" width="75%" alt="Visão geral no tema escuro, no desktop">
+  <img src="docs/screenshots/en/overview-dark-mobile.png" width="21.5%" alt="Visão geral no tema escuro, no celular">
 </p>
 
 ## Como rodar
@@ -59,8 +59,8 @@ Painel inicial, com o estado da equipe no momento.
 - Registro de ponto no topo da página e atalhos para as áreas mais usadas.
 
 <p align="center">
-  <img src="docs/screenshots/overview-web.png" width="75%" alt="Visão geral no desktop">
-  <img src="docs/screenshots/overview-mobile.png" width="21.5%" alt="Visão geral no celular">
+  <img src="docs/screenshots/en/overview-web.png" width="75%" alt="Visão geral no desktop">
+  <img src="docs/screenshots/en/overview-mobile.png" width="21.5%" alt="Visão geral no celular">
 </p>
 
 ### Meu expediente
@@ -74,8 +74,8 @@ Onde cada pessoa registra a própria jornada.
 - Pedidos de ajuste de ponto, hora extra e ausência.
 
 <p align="center">
-  <img src="docs/screenshots/my-time-web.png" width="75%" alt="Meu expediente no desktop">
-  <img src="docs/screenshots/my-time-mobile.png" width="21.5%" alt="Meu expediente no celular">
+  <img src="docs/screenshots/en/my-time-web.png" width="75%" alt="Meu expediente no desktop">
+  <img src="docs/screenshots/en/my-time-mobile.png" width="21.5%" alt="Meu expediente no celular">
 </p>
 
 ### Equipe
@@ -87,8 +87,8 @@ Cadastro dos colaboradores, em tabela ou em cards.
 - Cadastro e edição com validação, e remoção com confirmação.
 
 <p align="center">
-  <img src="docs/screenshots/team-web.png" width="75%" alt="Equipe no desktop">
-  <img src="docs/screenshots/team-mobile.png" width="21.5%" alt="Equipe no celular">
+  <img src="docs/screenshots/en/team-web.png" width="75%" alt="Equipe no desktop">
+  <img src="docs/screenshots/en/team-mobile.png" width="21.5%" alt="Equipe no celular">
 </p>
 
 ### Detalhes do colaborador
@@ -100,8 +100,8 @@ Página individual, aberta a partir da lista da equipe.
 - Informações pessoais, gestor e projetos associados.
 
 <p align="center">
-  <img src="docs/screenshots/employee-web.png" width="75%" alt="Detalhes do colaborador no desktop">
-  <img src="docs/screenshots/employee-mobile.png" width="21.5%" alt="Detalhes do colaborador no celular">
+  <img src="docs/screenshots/en/employee-web.png" width="75%" alt="Detalhes do colaborador no desktop">
+  <img src="docs/screenshots/en/employee-mobile.png" width="21.5%" alt="Detalhes do colaborador no celular">
 </p>
 
 ### Escalas
@@ -113,8 +113,8 @@ Calendário de turnos por dia, semana ou mês.
 - Alerta de conflitos: turnos sobrepostos, turno durante licença, jornada acima do limite e descanso insuficiente.
 
 <p align="center">
-  <img src="docs/screenshots/schedule-web.png" width="75%" alt="Escalas no desktop">
-  <img src="docs/screenshots/schedule-mobile.png" width="21.5%" alt="Escalas no celular">
+  <img src="docs/screenshots/en/schedule-web.png" width="75%" alt="Escalas no desktop">
+  <img src="docs/screenshots/en/schedule-mobile.png" width="21.5%" alt="Escalas no celular">
 </p>
 
 ### Controle de ponto
@@ -127,8 +127,8 @@ Todas as marcações da organização, para acompanhamento do gestor.
 - Exportação em CSV.
 
 <p align="center">
-  <img src="docs/screenshots/time-tracking-web.png" width="75%" alt="Controle de ponto no desktop">
-  <img src="docs/screenshots/time-tracking-mobile.png" width="21.5%" alt="Controle de ponto no celular">
+  <img src="docs/screenshots/en/time-tracking-web.png" width="75%" alt="Controle de ponto no desktop">
+  <img src="docs/screenshots/en/time-tracking-mobile.png" width="21.5%" alt="Controle de ponto no celular">
 </p>
 
 ### Folhas de ponto
@@ -141,8 +141,8 @@ Consolidação semanal das horas e fluxo de aprovação.
 - Aba de solicitações, com ajustes, horas extras e ausências.
 
 <p align="center">
-  <img src="docs/screenshots/timesheets-web.png" width="75%" alt="Folhas de ponto no desktop">
-  <img src="docs/screenshots/timesheets-mobile.png" width="21.5%" alt="Folhas de ponto no celular">
+  <img src="docs/screenshots/en/timesheets-web.png" width="75%" alt="Folhas de ponto no desktop">
+  <img src="docs/screenshots/en/timesheets-mobile.png" width="21.5%" alt="Folhas de ponto no celular">
 </p>
 
 ### Projetos
@@ -154,8 +154,8 @@ Projetos da empresa, em cards ou em lista.
 - Criação e edição de projetos.
 
 <p align="center">
-  <img src="docs/screenshots/projects-web.png" width="75%" alt="Projetos no desktop">
-  <img src="docs/screenshots/projects-mobile.png" width="21.5%" alt="Projetos no celular">
+  <img src="docs/screenshots/en/projects-web.png" width="75%" alt="Projetos no desktop">
+  <img src="docs/screenshots/en/projects-mobile.png" width="21.5%" alt="Projetos no celular">
 </p>
 
 ### Detalhes do projeto
@@ -167,8 +167,8 @@ Acompanhamento de um projeto.
 - Lançamento manual de horas.
 
 <p align="center">
-  <img src="docs/screenshots/project-web.png" width="75%" alt="Detalhes do projeto no desktop">
-  <img src="docs/screenshots/project-mobile.png" width="21.5%" alt="Detalhes do projeto no celular">
+  <img src="docs/screenshots/en/project-web.png" width="75%" alt="Detalhes do projeto no desktop">
+  <img src="docs/screenshots/en/project-mobile.png" width="21.5%" alt="Detalhes do projeto no celular">
 </p>
 
 ### Relatórios
@@ -180,8 +180,8 @@ Seis relatórios: horas trabalhadas, presença, horas extras, produtividade, hor
 - Exportação em CSV.
 
 <p align="center">
-  <img src="docs/screenshots/reports-web.png" width="75%" alt="Relatórios no desktop">
-  <img src="docs/screenshots/reports-mobile.png" width="21.5%" alt="Relatórios no celular">
+  <img src="docs/screenshots/en/reports-web.png" width="75%" alt="Relatórios no desktop">
+  <img src="docs/screenshots/en/reports-mobile.png" width="21.5%" alt="Relatórios no celular">
 </p>
 
 ### Organização
@@ -193,8 +193,8 @@ Dados da empresa e regras de jornada.
 - Horário padrão, intervalo, tolerância de atraso, limite diário e descanso entre turnos. Essas regras alimentam saldos, atrasos e conflitos de escala.
 
 <p align="center">
-  <img src="docs/screenshots/organization-web.png" width="75%" alt="Organização no desktop">
-  <img src="docs/screenshots/organization-mobile.png" width="21.5%" alt="Organização no celular">
+  <img src="docs/screenshots/en/organization-web.png" width="75%" alt="Organização no desktop">
+  <img src="docs/screenshots/en/organization-mobile.png" width="21.5%" alt="Organização no celular">
 </p>
 
 ### Configurações
@@ -206,8 +206,8 @@ Seis seções: perfil, conta, notificações, horário de trabalho, registro de 
 - Restauração dos dados de exemplo.
 
 <p align="center">
-  <img src="docs/screenshots/settings-web.png" width="75%" alt="Configurações no desktop">
-  <img src="docs/screenshots/settings-mobile.png" width="21.5%" alt="Configurações no celular">
+  <img src="docs/screenshots/en/settings-web.png" width="75%" alt="Configurações no desktop">
+  <img src="docs/screenshots/en/settings-mobile.png" width="21.5%" alt="Configurações no celular">
 </p>
 
 ## Recursos gerais
