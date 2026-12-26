@@ -49,7 +49,7 @@ export function WeekView({ people, conflicts, onEdit, start }: ViewProps & { sta
             return (
               <Tooltip key={d} label={c.hint}>
                 <button type="button" aria-label={c.label} onClick={() => onEdit(e.id, d)}
-                  className={cx('shift', c.leave ? 'is-leave hatch' : !c.shifts.length ? 'is-off' : c.custom && 'is-custom', c.clash && 'is-clash')}>
+                  className={cx('shift', c.leave && !c.clash ? 'is-leave hatch' : !c.shifts.length ? 'is-off' : c.custom && 'is-custom', c.clash && 'is-clash')}>
                   {c.clash && <TriangleAlert size={13} aria-hidden />}
                   {c.leave && !c.clash ? <span className="shift-text">{t('schedule.onLeave')}</span> : c.shifts.length ? c.shifts.map((s) => <span key={s.id + s.start} className="shift-text num">{short(s.start)}<i>–</i>{short(s.end)}</span>) : <span className="shift-text">{t('schedule.off')}</span>}
                 </button>
